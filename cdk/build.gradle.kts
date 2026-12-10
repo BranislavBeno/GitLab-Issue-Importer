@@ -1,7 +1,7 @@
 plugins {
     java
     application
-    id("com.gorylenko.gradle-git-properties") version "4.0.1"
+    id("com.gorylenko.gradle-git-properties") version "4.0.2"
     id("org.openrewrite.rewrite") version "7.41.0"
 }
 
@@ -27,7 +27,7 @@ repositories {
 }
 
 dependencies {
-    val awsCdkLibVersion = "2.270.0"
+    val awsCdkLibVersion = "2.278.0"
     val rewriteRecipeBomVersion = "3.38.0"
     val jetbrainsAnnotationsVersion = "26.1.0"
 
